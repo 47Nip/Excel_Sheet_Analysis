@@ -1,0 +1,85 @@
+
+[
+    {
+    "id":1,
+    "name":"StoryBook",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":0,
+    "category":"free",
+    "image":"./6920933.jpg"
+    
+
+    },
+    {
+        "id":2,
+    "name":"Comedy Book",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":0,
+    "category":"free",
+    "image":"../../public/6920933.jpg"
+    },
+    {
+        "id":3,
+    "name":"Drama Book",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":0,
+    "category":"free",
+    "image":"../../public/6920933.jpg"
+    },
+    {
+        "id":4,
+    "name":"Science Fiction Book",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":0,
+    "category":"free",
+    "image":"../../public/6920933.jpg"
+    },
+    {
+        "id":5,
+    "name":"History Book",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":0,
+    "category":"free",
+    "image":"../../public/6920933.jpg"
+    },
+    {
+        "id":6,
+    "name":"StoryBook",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":0,
+    "category":"free",
+    "image":"../../public/6920933.jpg"
+    },
+    {
+         "id":7,
+    "name":"StoryBook",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":50,
+    "category":"Story",
+    "image":"../../public/6920933.jpg"
+    },
+    {
+         "id":8,
+    "name":"Food Books",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":200,
+    "category":"Food",
+    "image":"../../public/6920933.jpg"
+    },
+    {
+         "id":9,
+    "name":"Game Books",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":150,
+    "category":"game",
+    "image":"../../public/6920933.jpg"
+    },
+    {
+         "id":10,
+    "name":"Movie Books",
+    "title":"loream ipsum dolor sit amet, consectetur adipiscing elit.",
+    "price":320,
+    "category":"Movie",
+    "image":"../../public/6920933.jpg"
+    }
+]
